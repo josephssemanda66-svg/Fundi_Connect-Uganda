@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login / Register | FundiConnect Uganda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Fundi<span>Connect</span></a>
+      <input type="checkbox" id="menu" class="menu-toggle">
+      <label for="menu" class="hamburger">☰</label>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="find-fundi.html">Find a Fundi</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="btn-nav active">Login / Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="section-title">
+      <h2>Access Your Account</h2>
+      <p>Secure authentication for both Clients and Service Providers.</p>
+    </div>
+
+    <div style="max-width: 500px; margin: 0 auto;">
+      <input type="radio" id="tab-client" name="auth-tab" class="tab-input" checked>
+      <input type="radio" id="tab-fundi" name="auth-tab" class="tab-input">
+      
+      <div class="tabs">
+        <label for="tab-client" class="tab-label label-client">Client Login</label>
+        <label for="tab-fundi" class="tab-label label-fundi">Fundi Login</label>
+      </div>
+
+      <div class="tab-content tab-content-client form-box">
+        <form>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="client@example.com" required>
+          </div>
+          <div class="form-group">
+            <label>Password</label>
+            <input type="password" placeholder="••••••••" required>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%">Sign In as Client</button>
+          <p style="margin-top:1rem; font-size:0.9rem; color:var(--text-light);">Don't have an account? <a href="#" style="color:var(--primary)">Register here</a></p>
+        </form>
+      </div>
+
+      <div class="tab-content tab-content-fundi form-box">
+        <form>
+          <div class="form-group">
+            <label>Registration ID / Phone</label>
+            <input type="text" placeholder="+256 700..." required>
+          </div>
+          <div class="form-group">
+            <label>Password</label>
+            <input type="password" placeholder="••••••••" required>
+          </div>
+          <button type="submit" class="btn btn-secondary" style="width:100%">Sign In as Fundi</button>
+          <p style="margin-top:1rem; font-size:0.9rem; color:var(--text-light);">New artisan? <a href="#" style="color:var(--primary)">Apply for verification</a></p>
+        </form>
+      </div>
+
+      <p style="text-align:center; margin-top:1rem; font-size:0.85rem; color:var(--text-light);">
+        By continuing, you agree to our <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.
+      </p>
+    </div>
+  </div>
+
+  <footer>
+    <div class="copyright">© 2026 FundiConnect Uganda. Group D Course Work. All rights reserved.</div>
+  </footer>
+</body>
+</html>
